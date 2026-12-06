@@ -1,5 +1,5 @@
 # 💫 About Me:
-hi! my name is rojina and i'm passionate about tech, business, and everything in between! 
+hi! my name is rojina and i'm passionate about tech, economics, business and everything in between! 
 
 
 ## 🌐 Socials:
